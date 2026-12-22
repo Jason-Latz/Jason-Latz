@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/537fd42e-0906-4813-8dac-37ac2337df7c" alt="Jason smiling on a boat in front of steep green cliffs" width="320">
+</p>
+
 <a href="https://www.jasonlatz.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg">
